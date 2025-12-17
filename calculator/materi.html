@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Graph & MultiGraph</title>
+    <link rel="stylesheet" href="style/home.css">
+</head>
+<body>
+    <div class="navbar">
+        <h2 class="logo">Kelompok 8</h2>
+        <nav>
+            <a href="home.html">Beranda</a>
+            <a href="kalkulator.html">###</a>
+            <a href="materi.html">Materi</a>
+        </nav>
+    </div>
+
+        <div class="hero">
+            <h2 >Penjelasan Tentang</h2>
+            <h3>Graph & MultiGraph</h3>
+            <p>
+                Graf 
+                G = (V ,E), yang dalam hal ini: <br>
+                V : himpunan tidak-kosong dari simpul-simpul (vertices) <br>
+                = {v1, v2, ......., vn} <br>
+                E : himpunan sisi (edges) yang menghubungkan sepasang simpul <br>
+                = {e1, e2, ......., en} <br> 
+            </p>
+
+            <p>
+                <b>Gambar Graph sederhana!!</b>
+            </p>
+            <p class="gambar1">
+                <img src="graphSederhana.png"> 
+                Graf 1 adalah graf dengan : <br>
+                V = {1, 2, 3, 4} <br>
+                E = {(1,2), (1,3),(2,3),(2,4), (3,4)} <br>
+            </p>
+            <p>
+                <b>Penjelasan: </b> <br>
+                
+            </p>
+
+            <p>
+                <b>Gambar Multi Graph sederhana!!</b>
+            </p>
+            <p class="gambar1">
+                <img src="multigraphSederhana.png">
+                Graf 2 adalah graf dengan : <br>
+                V = {1, 2, 3, 4} <br>
+                E = {(1,2), (2,3),(1,3),(1,3), (2,4), (3,4), (3,4)} <br> 
+                En= {e1, e2, e3, e4, e5, e6, e7} <br>
+            </p>
+            <p>
+                <b>Penjelasan: </b> <br>
+                Pada G2, sisi e3 = (1,3), dan sisi e4 = (1,3) dinamakan sisi ganda (multiple edges atau pararel edges) karena kedua sisi ini menghubungi dua buah simpul yang sama, yaitu simpul 1 dan simpul 3.
+            </p>
+
+            <p>
+                <b>Gambar MultiGraph loop !!</b>
+            </p>
+            <p class="gambar1">
+                <img src="MultiGraphLoop.png"> 
+                Graf 3 adalah graf dengan : <br>
+                V = {1, 2, 3, 4} <br>
+                E = {(1,2), (2,3),(1,3),(3,4), (2,4), (3,4), (3,4), (3,3)} <br>
+                En= {e1, e2, e3, e4, e5, e6, e7, e8}
+            </p>
+            <p>
+                <b>Penjelasan: </b> <br>
+                Pada G3, sisi e8 = (3,3) ini dinamakan gelang atau loop karena ia berawal dan berakhir pada simpul yang sama.
+            </p>
+            <a href="materiLanjut.html">Lanjut ke materi berikutnya  <button class="btn">Lanjut</button></a>
+        </div>
+</body>
+</html>

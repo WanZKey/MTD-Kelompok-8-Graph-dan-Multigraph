@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jenis Jenis graph </title>
+    <link rel="stylesheet" href="style/home.css">
+</head>
+<body>
+    <div class="navbar">
+        <h2 class="logo">Kelompok 8</h2>
+        <nav>
+            <a href="home.html">Beranda</a>
+            <a href="kalkulator.html">###</a>
+            <a href="materi.html">Materi</a>
+        </nav>
+    </div>
+
+        <div class="hero">
+            <h2 >Penjelasan Tentang</h2>
+            <h3>Jenis Jenis Graph </h3>
+            <p>
+                graf dapat dikelompokan menjadi beberap kategori (jenis) bergantung pada sudut pandang pengelompokannya, pengelompokan graf dapat dipandang berdasarkan ada tidaknya sisi ganda atau sisi kalang, bedasarkan jumlah simpul, atau bedasarkan orientasi arah pada sisi.
+                bedasarkan ada tidaknya gelang atau sisi ganda pada suatu graf, maka secara umum graf dapat digolongkan menjasi dua jenis:
+            </p>
+
+            <p>
+                <b>Gambar garph berarah  (Directed Graph / Digraph)</b>
+            </p>
+            <div class="materi2">
+                <img src="graphTerarah.png"> 
+                <div class="teks">
+                    <b>Ciri-ciri: </b> <br>
+                    <ul>
+                        <li>Setiap sisi memiliki arah.</li>
+                        <li>Hubungan satu arah (tidak timbal balik, kecuali ada dua sisi berlawanan).</li>
+                        <li> Sisi ditulis sebagai pasangan berurutan, misalnya: E = (1 → 2)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <p>
+                <b>Gambar graph tidak berarah (Undirected Graph) </b>
+            </p>
+            <div class="materi2">
+                <img src="graphSederhana.png"> 
+                <div class="teks">
+                    <b>Ciri-ciri: </b> <br>
+                    <ul>
+                        <li>Sisi tidak memiliki arah.</li>
+                        <li>Sisi menyatakan hubungan timbal balik (dua arah).</li>
+                        <li>Jika ada sisi antara simpul A dan B, maka kamu bisa pergi dari A ke B dan dari B ke A.</li>
+                        <li>Sisi ditulis sebagai pasangan tak berurutan, misalnya: {A, B} atau (B, A)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <p>
+                <b>Gambar berarah  (Directed Graph / Digraph)</b>
+            </p>
+            <div class="materi2">
+                <img src="simpleGraph.png"> 
+                <div class="teks">
+                    <b>Ciri-ciri: </b> <br>
+                    <p>
+                        Graf yang tidak mengandung gelang maupun sisi ganda dinamakan graf sederhana. pada graf sederhana, sisi adalah pasangan tak terurut.jadi, menuliskan sisi (u,v) sama saja dengan (v,u). 
+                    </p>
+                </div>
+            </div>
+            
+            <p>
+                <b>Gambar Graph Tak-Sederhana </b>
+            </p>
+            <div class="materi2">
+                <img src="MultiGraphLoop.png"> 
+                <div class="teks">
+                    <b>Ciri-ciri: </b> <br>
+                    <p>
+                        Graf yang mengandung sisi ganda atau gelang dinamakan graf tak sederhana (unsimpel graph), ada dua macam graf tak sederhana yaitu: 
+                    </p>
+                    <ul>
+                        <li>graf ganda(multigraph), atau graf semu(peseodgraph), graf ganda adalah graf yang mengandung sisi ganda. sisi ganda yang menghubungkan sepasang simpul bisa lebih dari dua.</li>
+                        <li>Sedangkan graf semu adalah graf yang mengandung gelang (loop).</li>
+                    </ul>
+                </div>
+            </div>
+            <p>
+                <b>Cotoh jenis Graph tak-sederhana </b>
+            </p>
+            <div class="contoh-graph">
+                <div class="card">
+                    <h4>Graf Ganda (Multi-Graph)</h4>
+                    <img src="MultiGraphLoop.png" alt="Graf Ganda">
+                    <p>Graf yang mengandung sisi ganda.</p>
+                </div>
+
+                <div class="card">
+                    <h4>Graf Semu (Pseudo-Graph)</h4>
+                    <img src="MultiGraphLoop.png" alt="Graf Semu">
+                    <p>Graf yang mengandung sisi gelang.</p>
+                </div>
+            </div>
+        
+            
+            <a href="materi.html">Lanjut ke materi berikutnya  <button class="btn">Lanjut</button></a>
+        </div>
+</body>
+</html>
